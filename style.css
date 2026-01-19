@@ -1,0 +1,30 @@
+body {
+    background-color: bisque;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.card {
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    padding: auto;
+    margin: auto;
+    border: 10em;
+}
+
+#my-name{
+    color: blue;
+    font-size: 25px;
+}
+
+.card > p {
+    font-style: italic;
+}
+
+button:hover{
+    background-color: brown;
+}
+
